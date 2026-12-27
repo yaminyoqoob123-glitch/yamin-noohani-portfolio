@@ -1,174 +1,218 @@
  <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Yamin Noohani | Full Stack Developer Portfolio</title>
+    <title>Yamin Noohani | Full Stack Developer</title>
 
-    <meta name="description"
-        content="Official portfolio of Yamin Noohani, Software Engineering student, Java Backend Developer and aspiring Full Stack Developer.">
+    <meta name="description" content="Official portfolio of Yamin Noohani, Software Engineering student, Java Backend and Full Stack Developer.">
 
-    <meta name="keywords"
-        content="Yamin Noohani, Java Developer, Full Stack Developer, Software Engineer, Java Backend, MySQL, Spring Boot">
+    <meta name="keywords" content="Yamin Noohani, Java Developer, Full Stack Developer, Software Engineer, Portfolio">
 
     <meta name="author" content="Yamin Noohani">
 
-    <meta name="theme-color" content="#08172f">
+    <meta name="theme-color" content="#0b5cff">
 
     <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-    <link rel="icon" href="favicon.ico">
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
 
-<!-- =====================================
-     NAVIGATION BAR
-===================================== -->
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+    <div class="loader"></div>
+    <h2>YN<span>.</span></h2>
+</div>
 
-<header>
-
-    <nav class="navbar">
+<!-- NAVBAR -->
+<header class="header">
+    <nav class="navbar container">
 
         <a href="#home" class="logo">
             YN<span>.</span>
         </a>
 
-        <div class="nav-links">
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
 
-            <a href="#home">Home</a>
+        <div class="nav-actions">
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                <i class="fas fa-moon"></i>
+            </button>
 
-            <a href="#about">About</a>
+            <a href="#contact" class="btn btn-small">Hire Me <i class="fas fa-arrow-right"></i></a>
 
-            <a href="#services">Services</a>
-
-            <a href="#skills">Skills</a>
-
-            <a href="#education">Education</a>
-
-            <a href="#projects">Projects</a>
-
-            <a href="#journey">Journey</a>
-
-            <a href="#contact" class="contact-btn">
-                Contact Me
-            </a>
-
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
 
     </nav>
-
 </header>
-
-
-<!-- =====================================
-     HERO SECTION
-===================================== -->
 
 <main>
 
-<section class="hero" id="home">
+<!-- HERO SECTION -->
+<section class="hero section" id="home">
 
-    <div class="hero-container">
+    <div class="hero-bg-circle circle-one"></div>
+    <div class="hero-bg-circle circle-two"></div>
 
-        <div class="hero-content">
+    <div class="container hero-container">
 
-            <span class="small-heading">
-                SOFTWARE ENGINEERING STUDENT
-            </span>
+        <div class="hero-content reveal">
+
+            <div class="available">
+                <span class="status-dot"></span>
+                Welcome to my portfolio
+            </div>
+
+            <p class="hero-intro">HELLO, I'M</p>
 
             <h1>
-                Hello, I'm
-                <span>Yamin Noohani</span>
+                Yamin <span>Noohani</span>
             </h1>
 
             <h2>
-                Java Backend & Full Stack Developer
+                I'm a <span id="typingText"></span>
             </h2>
 
-            <p>
+            <p class="hero-description">
                 I am a Software Engineering student passionate about
-                building modern web applications, developing backend
-                systems, working with databases and creating practical
-                software solutions.
-            </p>
-
-            <p>
-                My current focus is Java development, MySQL,
-                Spring Boot and modern full stack technologies.
+                Java Backend Development and Full Stack Web Development.
+                I love creating modern, responsive and useful digital
+                experiences with clean code.
             </p>
 
             <div class="hero-buttons">
-
-                <a href="#projects" class="primary-btn">
-                    Explore My Projects
+                <a href="#projects" class="btn">
+                    Explore My Work <i class="fas fa-arrow-right"></i>
                 </a>
 
-                <a href="#contact" class="secondary-btn">
-                    Let's Connect
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
+            </div>
+
+            <div class="hero-socials">
+                <a href="https://github.com/yaqoob123-glitch" target="_blank" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
                 </a>
 
-            </div>
-
-            <div class="social-links">
-
-                <a href="https://github.com/yaqoob123-glitch"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    GitHub ↗
+                <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
                 </a>
 
-                <a href="mailto:yaminyoqoob123@gmail.com">
-                    Email ↗
+                <a href="mailto:yaminyoqoob123@gmail.com" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
                 </a>
-
             </div>
 
         </div>
 
+        <div class="hero-visual reveal">
 
-        <!-- DEVELOPER CODE CARD -->
+            <div class="profile-glow"></div>
 
-        <div class="developer-card">
-
-            <div class="card-header">
-
-                <span>●</span>
-                <span>●</span>
-                <span>●</span>
-
-                <small>Developer.java</small>
-
+            <div class="profile-frame">
+                <img src="images/profile.jpg" alt="Yamin Noohani Profile Photo">
             </div>
 
-            <div class="code-content">
+            <div class="floating-card card-java">
+                <i class="fab fa-java"></i>
+                <div>
+                    <strong>Java</strong>
+                    <small>Backend Development</small>
+                </div>
+            </div>
 
-                <p><span>01</span> public class Developer {</p>
+            <div class="floating-card card-code">
+                <i class="fas fa-code"></i>
+                <div>
+                    <strong>Developer</strong>
+                    <small>Always Learning</small>
+                </div>
+            </div>
 
-                <p><span>02</span> String name = "Yamin Noohani";</p>
+        </div>
 
-                <p><span>03</span> String role = "Full Stack Developer";</p>
+    </div>
 
-                <p><span>04</span> String language = "Java";</p>
+</section>
 
-                <p><span>05</span> </p>
+<!-- ABOUT -->
+<section class="about section" id="about">
 
-                <p><span>06</span> void develop() {</p>
+    <div class="container">
 
-                <p><span>07</span> &nbsp; learn();</p>
+        <div class="section-heading reveal">
+            <span class="section-label">GET TO KNOW ME</span>
+            <h2>About <span>Me</span></h2>
+            <p>Discover my journey, education and passion for technology.</p>
+        </div>
 
-                <p><span>08</span> &nbsp; practice();</p>
+        <div class="about-grid">
 
-                <p><span>09</span> &nbsp; buildProjects();</p>
+            <div class="about-image reveal">
+                <div class="about-image-box">
+                    <img src="images/profile.jpg" alt="Yamin Noohani">
+                </div>
 
-                <p><span>10</span> }</p>
+                <div class="experience-badge">
+                    <i class="fas fa-graduation-cap"></i>
+                    <strong>BS</strong>
+                    <span>Software Engineering</span>
+                </div>
+            </div>
 
-                <p><span>11</span> }</p>
+            <div class="about-content reveal">
+
+                <h3>Passionate About Building Digital Solutions</h3>
+
+                <p>
+                    Hello! I'm Yamin Noohani, a Software Engineering
+                    student at the University of Sindh, Jamshoro.
+                    I have a strong interest in software development,
+                    programming and modern web technologies.
+                </p>
+
+                <p>
+                    My main focus is Java Backend Development.
+                    I am developing my skills in Java, MySQL,
+                    HTML, CSS and JavaScript while exploring
+                    Spring Boot and Hibernate.
+                </p>
+
+                <p>
+                    My aim is to become a professional software
+                    developer and create practical applications
+                    that solve real-world problems.
+                </p>
+
+                <div class="about-info">
+
+                    <div><strong>Name:</strong> Yamin Noohani</div>
+                    <div><strong>Education:</strong> BS Software Engineering</div>
+                    <div><strong>University:</strong> University of Sindh</div>
+                    <div><strong>Batch:</strong> 2023–2027</div>
+                    <div><strong>Location:</strong> Sindh, Pakistan</div>
+                    <div><strong>Email:</strong> yaminyoqoob123@gmail.com</div>
+
+                </div>
+
+                <a href="#contact" class="btn">Let's Connect</a>
 
             </div>
 
@@ -178,594 +222,128 @@
 
 </section>
 
+<!-- SKILLS -->
+<section class="skills section" id="skills">
 
-<!-- =====================================
-     ABOUT SECTION
-===================================== -->
+    <div class="container">
 
-<section class="section" id="about">
+        <div class="section-heading reveal">
+            <span class="section-label">MY EXPERTISE</span>
+            <h2>Technical <span>Skills</span></h2>
+            <p>Technologies I work with and currently explore.</p>
+        </div>
 
-    <div class="section-heading">
+        <div class="skills-grid">
 
-        <span>WHO I AM</span>
+            <div class="skill-card reveal">
+                <i class="fab fa-java"></i>
+                <h3>Java</h3>
+                <p>Programming & OOP</p>
+            </div>
 
-        <h2>About Me</h2>
+            <div class="skill-card reveal">
+                <i class="fas fa-database"></i>
+                <h3>MySQL</h3>
+                <p>Database Management</p>
+            </div>
 
-        <p>
-            Get to know more about my background and interests.
-        </p>
+            <div class="skill-card reveal">
+                <i class="fab fa-html5"></i>
+                <h3>HTML5</h3>
+                <p>Web Structure</p>
+            </div>
 
-    </div>
+            <div class="skill-card reveal">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS3</h3>
+                <p>Web Styling</p>
+            </div>
 
+            <div class="skill-card reveal">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Web Interactivity</p>
+            </div>
 
-    <div class="about-content">
+            <div class="skill-card reveal">
+                <i class="fab fa-bootstrap"></i>
+                <h3>Bootstrap</h3>
+                <p>Responsive Design</p>
+            </div>
 
-        <h3>
-            Software Engineering Student & Aspiring Full Stack Developer
-        </h3>
+            <div class="skill-card reveal">
+                <i class="fab fa-github"></i>
+                <h3>Git & GitHub</h3>
+                <p>Version Control</p>
+            </div>
 
-        <p>
-            My name is Yamin Noohani. I am pursuing a Bachelor of
-            Science in Software Engineering at the University of Sindh,
-            Jamshoro, Pakistan.
-        </p>
-
-        <p>
-            I am interested in software engineering, Java programming,
-            web development, backend technologies and database systems.
-        </p>
-
-        <p>
-            I enjoy learning programming concepts and applying them
-            through practical projects. My goal is to improve my
-            problem-solving abilities and become a skilled software
-            developer.
-        </p>
-
-        <p>
-            I am currently strengthening my knowledge of Core Java,
-            MySQL, HTML, CSS, JavaScript and Spring Boot.
-        </p>
-
-        <p>
-            I believe that consistent practice, real-world projects
-            and continuous learning are important parts of becoming
-            a professional developer.
-        </p>
-
-    </div>
-
-</section>
-
-
-<!-- =====================================
-     SERVICES SECTION
-===================================== -->
-
-<section class="section skills-section" id="services">
-
-    <div class="section-heading">
-
-        <span>WHAT I FOCUS ON</span>
-
-        <h2>Development Areas</h2>
-
-        <p>
-            My areas of interest and current development focus.
-        </p>
-
-    </div>
-
-
-    <div class="skills-grid">
-
-        <div class="skill-card">
-
-            <h3>Frontend Development</h3>
-
-            <p>
-                Creating website structures, responsive layouts
-                and user interfaces using HTML, CSS and JavaScript.
-            </p>
+            <div class="skill-card reveal">
+                <i class="fas fa-leaf"></i>
+                <h3>Spring Boot</h3>
+                <p>Currently Learning</p>
+            </div>
 
         </div>
 
-
-        <div class="skill-card">
-
-            <h3>Backend Development</h3>
-
-            <p>
-                Learning Java backend programming, application
-                architecture and server-side development.
-            </p>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <h3>Database Development</h3>
-
-            <p>
-                Working with MySQL, database structures,
-                SQL queries and data management.
-            </p>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <h3>Java Programming</h3>
-
-            <p>
-                Practicing Core Java, object-oriented programming
-                and problem-solving concepts.
-            </p>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <h3>Web Applications</h3>
-
-            <p>
-                Exploring complete web application development
-                with frontend, backend and database integration.
-            </p>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <h3>Version Control</h3>
-
-            <p>
-                Using Git and GitHub to manage source code
-                and organize development projects.
-            </p>
-
+        <div class="learning-box reveal">
+            <i class="fas fa-rocket"></i>
+            <div>
+                <h3>Currently Learning</h3>
+                <p>Spring Boot • Hibernate • REST APIs • Backend Development</p>
+            </div>
         </div>
 
     </div>
 
 </section>
 
+<!-- SERVICES -->
+<section class="services section" id="services">
 
-<!-- =====================================
-     TECHNICAL SKILLS
-===================================== -->
+    <div class="container">
 
-<section class="section" id="skills">
-
-    <div class="section-heading">
-
-        <span>MY TECHNOLOGIES</span>
-
-        <h2>Technical Skills</h2>
-
-        <p>
-            Technologies I use and currently learn.
-        </p>
-
-    </div>
-
-
-    <div class="skills-grid">
-
-
-        <!-- PROGRAMMING -->
-
-        <div class="skill-card">
-
-            <h3>Java</h3>
-
-            <p>
-                Core Java, OOP, programming fundamentals
-                and basic application development.
-            </p>
-
+        <div class="section-heading reveal">
+            <span class="section-label">WHAT I DO</span>
+            <h2>My <span>Services</span></h2>
+            <p>Development areas I am working towards.</p>
         </div>
 
-
-        <!-- FRONTEND -->
-
-        <div class="skill-card">
-
-            <h3>HTML5</h3>
-
-            <p>
-                Semantic HTML, webpage structure
-                and website content.
-            </p>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <h3>CSS3</h3>
-
-            <p>
-                Responsive design, layouts,
-                styling and modern user interfaces.
-            </p>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <h3>JavaScript</h3>
-
-            <p>
-                JavaScript fundamentals,
-                basic logic and frontend interactivity.
-            </p>
-
-        </div>
-
-
-        <!-- DATABASE -->
-
-        <div class="skill-card">
-
-            <h3>MySQL</h3>
-
-            <p>
-                SQL queries, relational databases
-                and database management.
-            </p>
-
-        </div>
-
-
-        <!-- BACKEND -->
-
-        <div class="skill-card">
-
-            <h3>Spring Boot</h3>
-
-            <p>
-                Currently learning Java backend
-                development with Spring Boot.
-            </p>
-
-        </div>
-
-
-        <!-- TOOLS -->
-
-        <div class="skill-card">
-
-            <h3>Git</h3>
-
-            <p>
-                Source code version control
-                and development workflow.
-            </p>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <h3>GitHub</h3>
-
-            <p>
-                Repository management,
-                project hosting and collaboration.
-            </p>
-
-        </div>
-
-
-        <div class="skill-card">
-
-            <h3>IntelliJ IDEA</h3>
-
-            <p>
-                Java programming,
-                project development and debugging.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =====================================
-     EDUCATION SECTION
-===================================== -->
-
-<section class="section skills-section" id="education">
-
-    <div class="section-heading">
-
-        <span>ACADEMIC BACKGROUND</span>
-
-        <h2>My Education</h2>
-
-        <p>
-            My academic journey in software engineering.
-        </p>
-
-    </div>
-
-
-    <div class="about-content">
-
-        <h3>
-            Bachelor of Science in Software Engineering
-        </h3>
-
-        <p>
-            University of Sindh, Jamshoro
-        </p>
-
-        <p>
-            Department: Software Engineering
-        </p>
-
-        <p>
-            Batch: 2023 – 2027
-        </p>
-
-        <p>
-            Areas of academic interest include programming,
-            database systems, software engineering,
-            information security and web technologies.
-        </p>
-
-    </div>
-
-</section>
-
-
-<!-- =====================================
-     DEVELOPMENT JOURNEY
-===================================== -->
-
-<section class="section" id="journey">
-
-    <div class="section-heading">
-
-        <span>MY LEARNING PROCESS</span>
-
-        <h2>Development Journey</h2>
-
-        <p>
-            My ongoing learning and professional development goals.
-        </p>
-
-    </div>
-
-
-    <div class="projects-grid">
-
-        <div class="project-card">
-
-            <span class="project-number">01</span>
-
-            <h3>Programming Fundamentals</h3>
-
-            <p>
-                Building a strong foundation in programming,
-                Java syntax, logic and object-oriented programming.
-            </p>
-
-        </div>
-
-
-        <div class="project-card">
-
-            <span class="project-number">02</span>
-
-            <h3>Database Development</h3>
-
-            <p>
-                Practicing SQL, MySQL database management,
-                relational tables and database connectivity.
-            </p>
-
-        </div>
-
-
-        <div class="project-card">
-
-            <span class="project-number">03</span>
-
-            <h3>Backend Development</h3>
-
-            <p>
-                Learning Spring Boot, REST APIs and
-                backend application development.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =====================================
-     FEATURED PROJECTS
-===================================== -->
-
-<section class="section skills-section" id="projects">
-
-    <div class="section-heading">
-
-        <span>MY DEVELOPMENT WORK</span>
-
-        <h2>Featured Projects</h2>
-
-        <p>
-            Programming exercises and application projects
-            I have worked on or am developing.
-        </p>
-
-    </div>
-
-
-    <div class="projects-grid">
-
-
-        <!-- PROJECT 1 -->
-
-        <div class="project-card">
-
-            <span class="project-number">01</span>
-
-            <h3>Mobile Shop Management</h3>
-
-            <p>
-                A mobile shop management application concept
-                for managing mobile products, customer details
-                and orders.
-            </p>
-
-            <div class="tech-tags">
-
-                <span>Java</span>
-
-                <span>Spring Boot</span>
-
-                <span>MySQL</span>
-
+        <div class="services-grid">
+
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-code"></i></div>
+                <h3>Web Development</h3>
+                <p>Building responsive and modern websites using HTML, CSS and JavaScript.</p>
             </div>
 
-        </div>
-
-
-        <!-- PROJECT 2 -->
-
-        <div class="project-card">
-
-            <span class="project-number">02</span>
-
-            <h3>Java Practice Applications</h3>
-
-            <p>
-                A collection of Java programming exercises
-                including calculator, ATM system,
-                student marksheet and other applications.
-            </p>
-
-            <div class="tech-tags">
-
-                <span>Java</span>
-
-                <span>OOP</span>
-
-                <span>Logic Building</span>
-
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fab fa-java"></i></div>
+                <h3>Java Development</h3>
+                <p>Developing Java applications using object-oriented programming concepts.</p>
             </div>
 
-        </div>
-
-
-        <!-- PROJECT 3 -->
-
-        <div class="project-card">
-
-            <span class="project-number">03</span>
-
-            <h3>Personal Portfolio Website</h3>
-
-            <p>
-                A responsive portfolio website to present
-                my education, technical skills, development
-                interests and contact information.
-            </p>
-
-            <div class="tech-tags">
-
-                <span>HTML5</span>
-
-                <span>CSS3</span>
-
-                <span>JavaScript</span>
-
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-database"></i></div>
+                <h3>Database Management</h3>
+                <p>Working with MySQL to organize, store and manage application data.</p>
             </div>
 
-        </div>
-
-
-        <!-- PROJECT 4 -->
-
-        <div class="project-card">
-
-            <span class="project-number">04</span>
-
-            <h3>Student Marksheet System</h3>
-
-            <p>
-                A Java practice application for entering
-                subject marks and displaying student results.
-            </p>
-
-            <div class="tech-tags">
-
-                <span>Java</span>
-
-                <span>OOP</span>
-
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3>Responsive Design</h3>
+                <p>Creating layouts that adapt to mobile, tablet and desktop screens.</p>
             </div>
 
-        </div>
-
-
-        <!-- PROJECT 5 -->
-
-        <div class="project-card">
-
-            <span class="project-number">05</span>
-
-            <h3>ATM Management System</h3>
-
-            <p>
-                A programming practice project exploring
-                account operations and basic banking logic.
-            </p>
-
-            <div class="tech-tags">
-
-                <span>Java</span>
-
-                <span>Programming</span>
-
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-server"></i></div>
+                <h3>Backend Development</h3>
+                <p>Exploring server-side development, Spring Boot and REST APIs.</p>
             </div>
 
-        </div>
-
-
-        <!-- PROJECT 6 -->
-
-        <div class="project-card">
-
-            <span class="project-number">06</span>
-
-            <h3>Calculator Application</h3>
-
-            <p>
-                A basic application for performing
-                mathematical operations and practicing
-                programming fundamentals.
-            </p>
-
-            <div class="tech-tags">
-
-                <span>Java</span>
-
-                <span>Logic</span>
-
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-lightbulb"></i></div>
+                <h3>Problem Solving</h3>
+                <p>Improving programming logic and building practical solutions.</p>
             </div>
 
         </div>
@@ -774,126 +352,230 @@
 
 </section>
 
+<!-- PROJECTS -->
+<section class="projects section" id="projects">
 
-<!-- =====================================
-     GITHUB SECTION
-===================================== -->
+    <div class="container">
 
-<section class="section" id="github">
+        <div class="section-heading reveal">
+            <span class="section-label">MY PORTFOLIO</span>
+            <h2>Featured <span>Projects</span></h2>
+            <p>Some projects and development work.</p>
+        </div>
 
-    <div class="section-heading">
+        <div class="projects-grid">
 
-        <span>CODE & DEVELOPMENT</span>
+            <article class="project-card reveal">
+                <div class="project-image">
+                    <img src="https://placehold.co/600x400/eaf2ff/2563eb?text=Mobile+Shop+System" alt="Mobile Shop Project">
+                    <span class="project-number">01</span>
+                </div>
 
-        <h2>Explore My GitHub</h2>
+                <div class="project-content">
+                    <span class="project-category">Web Application</span>
+                    <h3>Mobile Shop Management</h3>
+                    <p>A planned web application for mobile products, users, administration and orders.</p>
 
-        <p>
-            Visit my GitHub profile to explore my repositories
-            and programming work.
-        </p>
+                    <div class="project-tags">
+                        <span>Java</span><span>MySQL</span><span>Spring Boot</span>
+                    </div>
+
+                    <a href="https://github.com/yaqoob123-glitch" target="_blank" class="project-link">
+                        View GitHub <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-image">
+                    <img src="https://placehold.co/600x400/eaf2ff/2563eb?text=Portfolio+Website" alt="Portfolio Website">
+                    <span class="project-number">02</span>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">Frontend Development</span>
+                    <h3>Personal Portfolio</h3>
+                    <p>A responsive portfolio website showcasing developer information, skills and projects.</p>
+
+                    <div class="project-tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+
+                    <a href="https://github.com/yaqoob123-glitch" target="_blank" class="project-link">
+                        View GitHub <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-image">
+                    <img src="https://placehold.co/600x400/eaf2ff/2563eb?text=Java+Applications" alt="Java Applications">
+                    <span class="project-number">03</span>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">Java Programming</span>
+                    <h3>Java Practice Projects</h3>
+                    <p>A collection of Java learning applications demonstrating programming fundamentals and OOP.</p>
+
+                    <div class="project-tags">
+                        <span>Java</span><span>OOP</span><span>Logic</span>
+                    </div>
+
+                    <a href="https://github.com/yaqoob123-glitch" target="_blank" class="project-link">
+                        View GitHub <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="projects-footer">
+            <a href="https://github.com/yaqoob123-glitch" target="_blank" class="btn">
+                Explore My GitHub <i class="fab fa-github"></i>
+            </a>
+        </div>
 
     </div>
 
+</section>
 
-    <div class="about-content">
+<!-- EDUCATION -->
+<section class="education section" id="education">
 
-        <h3>Yamin Noohani on GitHub</h3>
+    <div class="container">
 
-        <p>
-            I use GitHub to organize my coding projects,
-            practice programming and showcase my development work.
-        </p>
+        <div class="section-heading reveal">
+            <span class="section-label">MY JOURNEY</span>
+            <h2>Education & <span>Learning</span></h2>
+            <p>My academic background and development journey.</p>
+        </div>
 
-        <p>
-            My repositories include programming practice
-            and personal development projects.
-        </p>
+        <div class="timeline">
 
-        <a href="https://github.com/yaqoob123-glitch"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="primary-btn">
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>2023 – 2027</span>
+                    <h3>BS Software Engineering</h3>
+                    <h4>University of Sindh, Jamshoro</h4>
+                    <p>Studying software engineering, programming, databases and software development concepts.</p>
+                </div>
+            </div>
 
-            Visit My GitHub Profile ↗
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>Ongoing</span>
+                    <h3>Java Backend Development</h3>
+                    <h4>Self Learning & Practice</h4>
+                    <p>Learning Java, MySQL, Spring Boot, Hibernate and REST API development.</p>
+                </div>
+            </div>
 
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>Ongoing</span>
+                    <h3>Web Development</h3>
+                    <h4>Practical Projects</h4>
+                    <p>Practicing HTML, CSS, JavaScript, responsive layouts and GitHub.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GITHUB -->
+<section class="github-section section">
+
+    <div class="container github-box reveal">
+
+        <div>
+            <span class="section-label">LET'S BUILD SOMETHING</span>
+            <h2>Explore My <span>GitHub</span></h2>
+            <p>Check out my repositories, programming practice and development projects.</p>
+        </div>
+
+        <a href="https://github.com/yaqoob123-glitch" target="_blank" class="btn">
+            Visit GitHub <i class="fab fa-github"></i>
         </a>
 
     </div>
 
 </section>
 
+<!-- CONTACT -->
+<section class="contact section" id="contact">
 
-<!-- =====================================
-     CONTACT SECTION
-===================================== -->
+    <div class="container">
 
-<section class="contact-section" id="contact">
-
-    <div class="contact-container">
-
-        <span>GET IN TOUCH</span>
-
-        <h2>
-            Let's Connect & Build Something Great.
-        </h2>
-
-        <p>
-            I am interested in software development,
-            learning opportunities, internships and
-            professional connections.
-        </p>
-
-
-        <div class="hero-buttons"
-             style="justify-content:center;">
-
-            <a href="mailto:yaminyoqoob123@gmail.com"
-               class="primary-btn">
-
-                Send Me an Email
-
-            </a>
-
-            <a href="https://github.com/yaqoob123-glitch"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="secondary-btn">
-
-                GitHub Profile
-
-            </a>
-
+        <div class="section-heading reveal">
+            <span class="section-label">GET IN TOUCH</span>
+            <h2>Contact <span>Me</span></h2>
+            <p>Have a project, opportunity or question? Send me a message.</p>
         </div>
 
+        <div class="contact-grid">
 
-        <div class="contact-details">
+            <div class="contact-info reveal">
 
-            <p>
-                <strong>Email:</strong>
-                <a href="mailto:yaminyoqoob123@gmail.com">
-                    yaminyoqoob123@gmail.com
-                </a>
-            </p>
+                <h3>Let's Talk About Your Project</h3>
 
+                <p>
+                    Feel free to contact me for professional
+                    opportunities, internships and collaboration.
+                </p>
 
-            <p>
-                <strong>GitHub:</strong>
+                <div class="contact-detail">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <small>Email</small>
+                        <strong>yaminyoqoob123@gmail.com</strong>
+                    </div>
+                </div>
 
-                <a href="https://github.com/yaqoob123-glitch"
-                   target="_blank"
-                   rel="noopener noreferrer">
+                <div class="contact-detail">
+                    <i class="fab fa-github"></i>
+                    <div>
+                        <small>GitHub</small>
+                        <strong>yaqoob123-glitch</strong>
+                    </div>
+                </div>
 
-                    Yamin Noohani ↗
+                <div class="contact-detail">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <small>Location</small>
+                        <strong>Sindh, Pakistan</strong>
+                    </div>
+                </div>
 
-                </a>
+            </div>
 
-            </p>
+            <form class="contact-form reveal" id="contactForm">
 
+                <div class="form-row">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
 
-            <p>
-                <strong>Location:</strong>
-                Jamshoro, Sindh, Pakistan
-            </p>
+                <input type="text" id="subject" placeholder="Subject" required>
+
+                <textarea id="message" rows="6" placeholder="Write your message..." required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message <i class="fas fa-paper-plane"></i>
+                </button>
+
+                <p class="form-note" id="formNote">
+                    Your email application will open with your message.
+                </p>
+
+            </form>
 
         </div>
 
@@ -903,70 +585,34 @@
 
 </main>
 
+<!-- FOOTER -->
+<footer class="footer">
 
-<!-- =====================================
-     FOOTER
-===================================== -->
+    <div class="container">
 
-<footer>
+        <a href="#home" class="footer-logo">YN<span>.</span></a>
 
-    <p>
-        © <span id="current-year">2026</span>
-        Yamin Noohani. All Rights Reserved.
-    </p>
+        <div class="footer-socials">
+            <a href="https://github.com/yaqoob123-glitch" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:yaminyoqoob123@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
 
-    <p>
-        Designed & Developed by Yamin Noohani
-    </p>
+        <p>Designed & Developed by <strong>Yamin Noohani</strong></p>
 
-    <p>
-        Full Stack Development | Java Backend | Software Engineering
-    </p>
+        <p class="copyright">
+            © <span id="year"></span> Yamin Noohani. All Rights Reserved.
+        </p>
+
+    </div>
 
 </footer>
 
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
 
-<!-- =====================================
-     JAVASCRIPT
-===================================== -->
-
-<script>
-
-    // Automatically update copyright year
-
-    const yearElement = document.getElementById("current-year");
-
-    if (yearElement) {
-        yearElement.textContent = new Date().getFullYear();
-    }
-
-
-    // Smooth navigation for internal links
-
-    document.querySelectorAll('a[href^="#"]').forEach(link => {
-
-        link.addEventListener("click", function(event) {
-
-            const targetId = this.getAttribute("href");
-
-            const target = document.querySelector(targetId);
-
-            if (target) {
-
-                event.preventDefault();
-
-                target.scrollIntoView({
-                    behavior: "smooth"
-                });
-
-            }
-
-        });
-
-    });
-
-</script>
+<script src="script.js"></script>
 
 </body>
-
 </html>
